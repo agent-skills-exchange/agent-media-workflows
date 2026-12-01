@@ -1,0 +1,12 @@
+{
+  "references": [
+    "SKILL.md",
+    "reference.md"
+  ],
+  "project_adapter_contract": {
+    "path": "reference.md",
+    "bundled": false,
+    "required_for": "The selected builder, assets, renderer, visual review and cloud/native update. Missing required implementation, rights or acceptance evidence blocks that feature.",
+    "qualification": "Project records exact recovered implementation/version and native account/ID/revision boundaries; no generic builder, cloud client or credential is bundled."
+  }
+}

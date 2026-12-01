@@ -1,0 +1,19 @@
+{
+  "format": "agent-skill-collection-v1",
+  "status": "source-index",
+  "skills": {
+    "presentation-iteration": {"manifest": "skills/presentation-iteration/dependencies.json"}
+  },
+  "development": {
+    "python": ">=3.11",
+    "dependencies": "standard-library; separate pinned marketplace validator checkout",
+    "marketplace_validation": {
+      "repository": "agent-skills-exchange/briar-harness",
+      "revision": "39565f41e7743f64b3216106eabf9f7894aaf215",
+      "license": "GPL-3.0-or-later",
+      "scope": "offline manifest validation only; not a runtime dependency"
+    }
+  },
+  "license": "GPL-3.0-only",
+  "runtime_claim": "Presentation guidance only. Recorder excluded pending unresolved checks; no live media, cloud, desktop or headless qualification."
+}
