@@ -1,0 +1,9 @@
+{
+  "references": ["SKILL.md", "setup.md", "reference.md", "ai-narrated-browser-demo.md", "phone-caption-editing.md", "quality-profiles.md"],
+  "project_adapter_contract": {
+    "path": "setup.md",
+    "bundled": false,
+    "required_for": "Selected editor/compositor, exact tool provenance, source rights, optional synthesis/transcription/provider adapters and applicable final-cut checks. Missing implementation, authority, rights or required QA blocks the feature.",
+    "qualification": "Procedure-only source candidate. No runtime, media, provider or headless qualification."
+  }
+}

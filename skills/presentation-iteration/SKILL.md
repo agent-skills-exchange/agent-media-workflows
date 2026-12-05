@@ -8,6 +8,12 @@ metadata:
 
 # Presentation iteration
 
+Use [screen-capture](../screen-capture/SKILL.md) for missing still/video inputs
+and [video-production](../video-production/SKILL.md) for finished clips. Apply
+the [shared quality profiles](../video-production/quality-profiles.md). Verify
+embedded video playback in the actual deck/export; a thumbnail is not playback.
+Load these companions only for the phase that needs them.
+
 Use for a new or revised PPTX or native slide deck. Read [reference.md](reference.md)
 for the project interfaces and publication checks; [project-contract.json](project-contract.json)
 lists their required recovery inputs. No account, recipient, house

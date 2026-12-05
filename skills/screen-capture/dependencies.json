@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "features": [
+    "guidance",
+    "offline-contracts",
+    "native-metadata"
+  ],
+  "platforms": [
+    {
+      "id": "instruction-only",
+      "os": "any",
+      "distribution": "any",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "architectures": [
+        "any"
+      ],
+      "applies_to": [
+        "guidance"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    },
+    {
+      "id": "linux-helpers",
+      "os": "linux",
+      "distribution": "any",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "architectures": [
+        "x86_64"
+      ],
+      "applies_to": [
+        "offline-contracts",
+        "native-metadata"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    }
+  ],
+  "hosts": [],
+  "software": [
+    {
+      "id": "python3",
+      "kind": "runtime",
+      "version": {
+        "scheme": "pep440",
+        "constraint": ">=3.11"
+      },
+      "required": true,
+      "applies_to": [
+        "offline-contracts",
+        "native-metadata"
+      ],
+      "platforms": [
+        "linux-helpers"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "python3",
+        "source": "https://www.python.org/",
+        "instructions": "setup.md"
+      }
+    },
+    {
+      "id": "pygobject",
+      "kind": "runtime",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": true,
+      "applies_to": [
+        "native-metadata"
+      ],
+      "platforms": [
+        "linux-helpers"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "python3-gi",
+        "source": "https://pygobject.gnome.org/",
+        "instructions": "setup.md"
+      }
+    },
+    {
+      "id": "gstreamer",
+      "kind": "runtime",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": true,
+      "applies_to": [
+        "native-metadata"
+      ],
+      "platforms": [
+        "linux-helpers"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "Gst 1.0 and GstVideo 1.0 typelibs",
+        "source": "https://gstreamer.freedesktop.org/",
+        "instructions": "setup.md"
+      }
+    }
+  ],
+  "skills": [],
+  "network": [],
+  "credentials": [],
+  "lockfiles": []
+}

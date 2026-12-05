@@ -2,7 +2,9 @@
   "format": "agent-skill-collection-v1",
   "status": "source-index",
   "skills": {
-    "presentation-iteration": {"manifest": "skills/presentation-iteration/dependencies.json"}
+    "presentation-iteration": {"manifest": "skills/presentation-iteration/dependencies.json"},
+    "screen-capture": {"manifest": "skills/screen-capture/dependencies.json"},
+    "video-production": {"manifest": "skills/video-production/dependencies.json"}
   },
   "development": {
     "python": ">=3.11",
@@ -15,5 +17,5 @@
     }
   },
   "license": "GPL-3.0-only",
-  "runtime_claim": "Presentation guidance only. Recorder excluded pending unresolved checks; no live media, cloud, desktop or headless qualification."
+  "runtime_claim": "Three optional workflows and offline capture helpers. Retired experimental recorder excluded; host capture executors, editors, providers and assets remain project-supplied. No portable recorder, new-host, live media, cloud or headless qualification."
 }
