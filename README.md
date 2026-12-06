@@ -1,6 +1,6 @@
 # Agent media workflows
 
-Three independently loadable optional workflows, not a single recorder:
+Nine independently loadable optional workflows, not a single recorder:
 
 - [Screen capture](skills/screen-capture/SKILL.md): still/video acquisition and
   fidelity; analysis does not require editing, narration or a deck.
@@ -9,6 +9,12 @@ Three independently loadable optional workflows, not a single recorder:
   optional generation and final-cut review.
 - [Presentation iteration](skills/presentation-iteration/SKILL.md): editable
   decks and slide-by-slide rendered review, preserving native edits.
+- [Canva layout](skills/canva-mcp/SKILL.md): controlled copy, committed editing and export checks.
+- [Calm product UX](skills/kanso-ma-ux/SKILL.md): task-led accessible surfaces.
+- [Collateral](skills/marketing-collateral/SKILL.md): approved asset reuse, rights and provenance.
+- [Social images](skills/social-platform-image-sizes/SKILL.md): current requirements and served-preview proof.
+- [Team portraits](skills/team-bio-portraits/SKILL.md): honest framing and optional contact-sheet helper.
+- [Website branding](skills/website-branding-process/SKILL.md): guided design and explicit approval.
 
 Shared [quality profiles](skills/video-production/quality-profiles.md) distinguish
 analysis, internal explanation and customer/social output. Private does not mean
@@ -67,6 +73,13 @@ there. A pure-suite pass does not qualify this optional bridge. No package check
 proves portable capture, new-host setup, cloud operation, headless admission,
 active-chat reload or user acceptance. Private caller switching and the final
 concurrent-change review belong to later migration points.
+
+Optional portrait pixel tests with separately approved/preinstalled Pillow12.1.1:
+`python3 -B -I -m unittest discover -s tests/portraits -v`.
+See [portrait setup](skills/team-bio-portraits/setup.md) for the external source
+lock, native dependency/build qualification and synthetic-only test boundary.
+No private portrait, media library, brand or account is bundled. The original
+three public workflow directories remain unchanged; see [migration boundary](MIGRATION.md).
 
 First-party source: GPL-3.0-only. Assisted-by: Briar.
 

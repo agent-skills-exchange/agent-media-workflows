@@ -4,7 +4,13 @@
   "skills": {
     "presentation-iteration": {"manifest": "skills/presentation-iteration/dependencies.json"},
     "screen-capture": {"manifest": "skills/screen-capture/dependencies.json"},
-    "video-production": {"manifest": "skills/video-production/dependencies.json"}
+    "video-production": {"manifest": "skills/video-production/dependencies.json"},
+    "canva-mcp": {"manifest": "skills/canva-mcp/dependencies.json"},
+    "kanso-ma-ux": {"manifest": "skills/kanso-ma-ux/dependencies.json"},
+    "marketing-collateral": {"manifest": "skills/marketing-collateral/dependencies.json"},
+    "social-platform-image-sizes": {"manifest": "skills/social-platform-image-sizes/dependencies.json"},
+    "team-bio-portraits": {"manifest": "skills/team-bio-portraits/dependencies.json"},
+    "website-branding-process": {"manifest": "skills/website-branding-process/dependencies.json"}
   },
   "development": {
     "python": ">=3.11",
@@ -17,5 +23,5 @@
     }
   },
   "license": "GPL-3.0-only",
-  "runtime_claim": "Three optional workflows and offline capture helpers. Retired experimental recorder excluded; host capture executors, editors, providers and assets remain project-supplied. No portable recorder, new-host, live media, cloud or headless qualification."
+  "runtime_claim": "Nine optional workflows, offline capture helpers and optional pinned-Pillow contact-sheet helper. Retired experimental recorder excluded; host capture executors, editors, providers and assets remain project-supplied. No portable recorder, new-host, live media, cloud or headless qualification."
 }

@@ -19,6 +19,15 @@ FILES = {
         "SKILL.md", "reference.md", "dependencies.json", "project-contract.json")),
 }
 OWNERS = {"presentation-iteration", "screen-capture", "video-production"}
+NEW_OWNERS = {"canva-mcp", "kanso-ma-ux", "marketing-collateral", "social-platform-image-sizes",
+              "team-bio-portraits", "website-branding-process"}
+OWNERS.update(NEW_OWNERS)
+FILES.update({'MIGRATION.md', 'tests/test_media_remainder.py', 'tests/portraits/test_contact_sheet.py'})
+for name in NEW_OWNERS:
+    FILES.update(f'skills/{name}/{file}' for file in ('SKILL.md', 'dependencies.json'))
+for name in ('canva-mcp', 'marketing-collateral', 'social-platform-image-sizes', 'website-branding-process'):
+    FILES.add(f'skills/{name}/reference.md')
+FILES.update(f'skills/team-bio-portraits/{file}' for file in ('setup.md', 'pillow.lock.json', 'scripts/contact_sheet.py'))
 CAPTURE = Path("skills/screen-capture")
 PRODUCTION = Path("skills/video-production")
 FILES.update(str(CAPTURE / name) for name in (
@@ -121,7 +130,7 @@ def validate(root):
     local(root, folder, adapter["path"])
     if adapter["bundled"] is not False or "blocks" not in adapter["required_for"]:
         raise ValueError("false bundling or optional mandatory check")
-    for name in OWNERS - {"presentation-iteration"}:
+    for name in {"screen-capture", "video-production"}:
         owner = root / "skills" / name
         entry = (owner / "SKILL.md").read_text()
         for required in (f"name: {name}", "disable-model-invocation: true",
@@ -157,6 +166,18 @@ def validate(root):
         local(root, owner, adapter["path"])
         if adapter["bundled"] is not False or "blocks" not in adapter["required_for"]:
             raise ValueError("false runtime bundling")
+    for name in NEW_OWNERS:
+        owner = root/'skills'/name
+        entry = (owner/'SKILL.md').read_text()
+        for required in (f'name: {name}', 'disable-model-invocation: true',
+                         'agent-skills-exchange-dependencies: dependencies.json'):
+            if required not in entry.split('---', 2)[1]:
+                raise ValueError('Wrong new skill declaration')
+        manifest = load(owner/'dependencies.json')
+        if manifest['hosts'] or manifest['network'] or manifest['credentials'] or manifest['skills']:
+            raise ValueError('Unexpected host/provider activation')
+        if name != 'team-bio-portraits' and (manifest['features'] != ['guidance'] or manifest['software']):
+            raise ValueError('Unrequested runtime dependency')
     workflow = (root / ".github/workflows/validate.yml").read_text()
     if re.findall(r"uses: (\S+)", workflow) != [ACTION, ACTION]:
         raise ValueError("unpinned action")

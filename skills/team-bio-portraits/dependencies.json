@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "features": [
+    "guidance",
+    "contact-sheet"
+  ],
+  "platforms": [
+    {
+      "id": "instruction-only",
+      "os": "any",
+      "distribution": "any",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "architectures": [
+        "any"
+      ],
+      "applies_to": [
+        "guidance"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    },
+    {
+      "id": "python-helper",
+      "os": "any",
+      "distribution": "any",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "architectures": [
+        "any"
+      ],
+      "applies_to": [
+        "contact-sheet"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    }
+  ],
+  "hosts": [],
+  "software": [
+    {
+      "id": "python3",
+      "kind": "runtime",
+      "version": {
+        "scheme": "pep440",
+        "constraint": ">=3.11"
+      },
+      "required": true,
+      "applies_to": [
+        "contact-sheet"
+      ],
+      "platforms": [
+        "python-helper"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "python3",
+        "source": "https://www.python.org/downloads/",
+        "instructions": "setup.md"
+      }
+    },
+    {
+      "id": "pillow",
+      "kind": "library",
+      "version": {
+        "scheme": "exact",
+        "constraint": "12.1.1"
+      },
+      "required": true,
+      "applies_to": [
+        "contact-sheet"
+      ],
+      "platforms": [
+        "python-helper"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "Pillow==12.1.1",
+        "source": "https://pypi.org/project/pillow/12.1.1/",
+        "instructions": "setup.md"
+      }
+    }
+  ],
+  "skills": [],
+  "network": [],
+  "credentials": [],
+  "lockfiles": [
+    {
+      "path": "pillow.lock.json",
+      "sha256": "43ae48fe1a99fc6ea48792ddc888ed18b86083a141490e080e5b08d53ac72700",
+      "format": "json",
+      "applies_to": [
+        "contact-sheet"
+      ]
+    }
+  ]
+}
